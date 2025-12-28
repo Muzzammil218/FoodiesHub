@@ -1,0 +1,137 @@
+/* --- Dashboard Container --- */
+.order-history-section {
+    padding: 60px 0 100px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.history-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 40px;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+/* --- Order Card Styling --- */
+.order-card {
+    background: var(--white);
+    border-radius: 20px;
+    padding: 25px;
+    margin-bottom: 25px;
+    box-shadow: var(--shadow);
+    border-left: 6px solid var(--primary);
+    /* Visual accent */
+    transition: var(--transition);
+    animation: fadeInUp 0.5s ease-out;
+}
+
+.order-card:hover {
+    transform: translateX(10px);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.06);
+}
+
+/* --- Top Row: ID & Date --- */
+.order-meta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.order-id {
+    font-weight: 800;
+    color: var(--dark);
+    font-size: 1.1rem;
+}
+
+.order-date {
+    font-size: 0.9rem;
+    color: #888;
+}
+
+/* --- Middle Row: Details & Status --- */
+.order-details {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.order-items-info p {
+    font-size: 1rem;
+    color: #555;
+}
+
+.order-items-info strong {
+    color: var(--text);
+}
+
+.status-badge {
+    padding: 6px 14px;
+    border-radius: 50px;
+    font-size: 0.8rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    background: #e3fcef;
+    /* Light green */
+    color: #00b894;
+    /* Dark green */
+}
+
+/* --- Bottom Row: Total --- */
+.order-total-row {
+    margin-top: 15px;
+    text-align: right;
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: var(--primary);
+}
+
+/* --- Empty State --- */
+.no-orders-ui {
+    text-align: center;
+    padding: 80px 20px;
+    background: var(--white);
+    border-radius: 30px;
+}
+
+.no-orders-ui h2 {
+    margin-bottom: 20px;
+    color: #ccc;
+}
+
+/* --- Animations --- */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* --- Responsive Dashboard --- */
+@media (max-width: 600px) {
+
+    .order-meta,
+    .order-details {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+
+    .order-total-row {
+        text-align: left;
+    }
+
+    .order-card:hover {
+        transform: translateY(-5px);
+        /* Up instead of right on mobile */
+    }
+}

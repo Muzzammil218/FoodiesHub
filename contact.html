@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | FoodiesHub</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="static/css/base.css">
+    <link rel="stylesheet" href="static/css/contact.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">Foodies<span>Hub</span></a>
+            <ul class="nav-links">
+                <li><a href="index.html" class="nav-btn btn-secondary">Home</a></li>
+                <li><a href="menu.html" class="nav-btn btn-secondary">Menu</a></li>
+                <li><a href="about.html" class="nav-btn btn-secondary">About</a></li>
+                <li><a href="contact.html" class="nav-btn btn-secondary active">Contact</a></li>
+                <li><a href="cart.html" class="nav-btn btn-primary">🛒 Cart</a></li>
+                <li><button onclick="toggleDark()" id="theme-toggle" class="btn-theme">🌙</button></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="container">
+        <header class="contact-header">
+            <h1>Get in <span>Touch</span></h1>
+            <p>Have a question or feedback? We'd love to hear from you.</p>
+        </header>
+
+        <div class="contact-grid">
+            <aside class="contact-info">
+                <div class="info-item">
+                    <div class="info-icon">📍</div>
+                    <div class="info-text">
+                        <h3>Our Location</h3>
+                        <p>123 Foodie Street, Flavor Town, NY</p>
+                    </div>
+                </div>
+
+                <div class="info-item">
+                    <div class="info-icon">📞</div>
+                    <div class="info-text">
+                        <h3>Phone Number</h3>
+                        <p>+1 (555) 123-4567</p>
+                    </div>
+                </div>
+
+                <div class="info-item">
+                    <div class="info-icon">✉️</div>
+                    <div class="info-text">
+                        <h3>Email Address</h3>
+                        <p>support@foodieshub.com</p>
+                    </div>
+                </div>
+            </aside>
+
+            <section class="contact-form-card">
+                <form id="contact-form">
+                    <div class="form-group">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" placeholder="Enter your name" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" placeholder="Enter your email" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Your Message</label>
+                        <textarea id="message" rows="5" placeholder="How can we help you?" required></textarea>
+                    </div>
+
+                    <button type="submit" class="submit-btn">Send Message</button>
+                </form>
+            </section>
+        </div>
+
+        <section class="map-container">
+            <iframe 
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3022.2157071441!2d-73.9878441!3d40.7579747!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c25855c6480299%3A0x55194ec5a1ae072e!2sTimes%20Square!5e0!3m2!1sen!2sus!4v1690000000000!5m2!1sen!2sus" 
+                allowfullscreen="" 
+                loading="lazy">
+            </iframe>
+        </section>
+    </main>
+
+    <script src="static/js/index.js"></script>
+    <script>
+        // Simple functional alert for the form
+        document.getElementById('contact-form').addEventListener('submit', (e) => {
+            e.preventDefault();
+            alert("Thank you! Your message has been sent successfully.");
+            e.target.reset();
+        });
+    </script>
+</body>
+</html>

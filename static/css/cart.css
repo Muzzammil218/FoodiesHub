@@ -1,0 +1,149 @@
+.cart-header {
+    padding: 40px 0;
+    text-align: center;
+}
+
+.cart-header h1 span {
+    color: var(--primary);
+}
+
+.cart-wrapper {
+    display: flex;
+    gap: 30px;
+    margin-bottom: 100px;
+    align-items: flex-start;
+}
+
+/* Item Cards */
+.cart-items-list {
+    flex: 2;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.cart-item {
+    background: var(--white);
+    padding: 20px;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    box-shadow: var(--shadow);
+    animation: slideIn 0.4s ease-out;
+}
+
+.cart-item img {
+    width: 90px;
+    height: 90px;
+    border-radius: 15px;
+    object-fit: cover;
+    margin-right: 20px;
+}
+
+.item-info {
+    flex: 1;
+}
+
+.item-info h4 {
+    font-size: 1.1rem;
+    margin-bottom: 5px;
+}
+
+.item-info p {
+    color: var(--primary);
+    font-weight: 700;
+}
+
+.btn-remove {
+    background: #fff0f0;
+    color: #ff4757;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: var(--transition);
+}
+
+.btn-remove:hover {
+    background: var(--primary);
+    color: white;
+}
+
+/* Summary Sidebar */
+.cart-summary {
+    flex: 1;
+    background: var(--white);
+    padding: 30px;
+    border-radius: 25px;
+    box-shadow: var(--shadow);
+    position: sticky;
+    top: 110px;
+}
+
+.summary-row {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 15px;
+    color: #666;
+}
+
+.summary-row.total {
+    border-top: 2px dashed #eee;
+    padding-top: 15px;
+    margin-top: 15px;
+    font-size: 1.4rem;
+    font-weight: 800;
+    color: var(--text);
+}
+
+.btn-checkout {
+    width: 100%;
+    padding: 18px;
+    background: var(--primary);
+    color: white;
+    border: none;
+    border-radius: 15px;
+    font-size: 1.1rem;
+    font-weight: 700;
+    cursor: pointer;
+    margin-top: 20px;
+    transition: var(--transition);
+}
+
+.btn-checkout:hover {
+    background: var(--dark);
+    transform: translateY(-3px);
+}
+
+.continue-shopping {
+    display: block;
+    text-align: center;
+    margin-top: 15px;
+    color: #888;
+    text-decoration: none;
+    font-size: 0.9rem;
+}
+
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateX(-20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@media (max-width: 992px) {
+    .cart-wrapper {
+        flex-direction: column;
+    }
+
+    .cart-summary {
+        width: 100%;
+        position: static;
+    }
+}

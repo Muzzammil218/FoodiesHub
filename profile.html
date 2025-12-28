@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Profile - FoodiesHub</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="static/css/base.css">
+    <link rel="stylesheet" href="static/css/profile.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">Foodies<span>Hub</span></a>
+            <ul class="nav-links">
+                <li><a href="index.html" class="nav-btn btn-secondary">Home</a></li>
+                <li><a href="menu.html" class="nav-btn btn-secondary">Menu</a></li>
+                <li><a href="about.html" class="nav-btn btn-secondary">About</a></li>
+                <li><a href="contact.html" class="nav-btn btn-secondary">Contact</a></li>
+                <li><a href="cart.html" class="nav-btn btn-primary">🛒 Cart <span id="cart-count">0</span></a></li>
+                <li><a href="login.html" class="nav-btn btn-primary active" id="nav-auth-btn">Login</a></li>
+                <li><button onclick="toggleDark()" id="theme-toggle" class="btn-theme">🌙</button></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="container profile-container">
+        <aside class="profile-sidebar">
+            <div class="user-avatar">👤</div>
+            <h2 id="user-name-display">Guest User</h2>
+            <p id="user-email-display">Please login to see details</p>
+            <hr>
+            <button class="auth-btn btn-danger" onclick="logoutUser()">Logout Account</button>
+        </aside>
+
+        <section class="order-history">
+            <h3>Recent <span>Orders</span></h3>
+            <div id="orders-list" class="orders-list">
+            </div>
+        </section>
+    </main>
+
+    <script src="static/js/index.js"></script>
+    <script src="static/js/profile.js"></script>
+</body>
+
+</html>

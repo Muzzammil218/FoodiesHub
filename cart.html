@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Cart - FoodiesHub</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="static/css/base.css">
+    <link rel="stylesheet" href="static/css/cart.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">Foodies<span>Hub</span></a>
+
+            <ul class="nav-links">
+                <li><a href="index.html" class="nav-btn btn-secondary">Home</a></li>
+                <li><a href="menu.html" class="nav-btn btn-secondary">Menu</a></li>
+                <li><a href="about.html" class="nav-btn btn-secondary">About</a></li>
+                <li><a href="contact.html" class="nav-btn btn-secondary">Contact</a></li>
+                
+                <li><a href="cart.html" class="nav-btn btn-primary active">🛒 Cart <span id="cart-count">0</span></a></li>
+                <li><a href="login.html" class="nav-btn btn-primary" id="nav-auth-btn">Login</a></li>
+                
+                <li><button onclick="toggleDark()" id="theme-toggle" class="btn-theme">🌙</button></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="container">
+        <header class="cart-header">
+            <h1>Your <span>Shopping Cart</span></h1>
+            <p>Review your items before we start cooking!</p>
+        </header>
+
+        <div class="cart-wrapper">
+            <section id="cart-items" class="cart-items-list">
+                </section>
+
+            <aside class="cart-summary">
+                <h3>Order Summary</h3>
+                <div class="summary-details">
+                    <div class="summary-row">
+                        <span>Subtotal</span>
+                        <span id="subtotal">$0.00</span>
+                    </div>
+                    <div class="summary-row">
+                        <span>Delivery Fee</span>
+                        <span id="delivery">$5.00</span>
+                    </div>
+                    <div class="summary-row">
+                        <span>Tax (10%)</span>
+                        <span id="tax">$0.00</span>
+                    </div>
+                    <div class="summary-row total">
+                        <span>Total</span>
+                        <span id="grand-total">$0.00</span>
+                    </div>
+                </div>
+                <button class="btn-checkout" onclick="processOrder()">Proceed to Checkout</button>
+                <a href="menu.html" class="continue-shopping">← Add more food</a>
+            </aside>
+        </div>
+    </main>
+
+    <script src="static/js/index.js"></script>
+    <script src="static/js/cart.js"></script>
+</body>
+</html>

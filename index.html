@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FoodiesHub | Home</title>
+    <link rel="stylesheet" href="static/css/base.css">
+    <link rel="stylesheet" href="static/css/index.css">
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">Foodies<span>Hub</span></a>
+
+            <ul class="nav-links">
+                <li><a href="index.html" class="nav-btn btn-secondary">Home</a></li>
+                <li><a href="menu.html" class="nav-btn btn-secondary">Menu</a></li>
+                <li><a href="about.html" class="nav-btn btn-secondary">About</a></li>
+                <li><a href="contact.html" class="nav-btn btn-secondary">Contact</a></li>
+                <li><a href="cart.html" class="nav-btn btn-primary">🛒 Cart</a></li>
+                <li><a href="login.html" class="nav-btn btn-primary">Login</a></li>
+
+                <li><button onclick="toggleDark()" id="theme-toggle" class="btn-theme">🌙</button></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="container hero-grid">
+            <div class="hero-content">
+                <span class="badge-promo">🚀 Fast & Free Delivery</span>
+                <h1 class="reveal">The Quickest Way to Your <span>Favorite Food</span></h1>
+                <p class="reveal">Order from the best local restaurants with 100% fresh ingredients and blazing fast
+                    delivery to your doorstep.</p>
+
+                <div class="hero-actions">
+                    <a href="menu.html" class="nav-btn btn-primary lg">Order Now</a>
+                    <a href="about.html" class="nav-btn btn-secondary lg">How it works →</a>
+                </div>
+            </div>
+
+            <div class="hero-image">
+                <div class="image-wrapper">
+                    <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=600" alt="Special Pizza"
+                        class="main-food">
+                    <div class="floating-card">
+                        <div class="icon">🔥</div>
+                        <div>
+                            <strong>Popular Now</strong>
+                            <p>Pepperoni Feast</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="testimonials container">
+        <h2 class="section-title">What Our Foodies Say</h2>
+        <div class="testimonial-grid">
+            <div class="testi-card">
+                <div class="stars">⭐⭐⭐⭐⭐</div>
+                <p>"The fastest delivery in town. The pizza arrived steaming hot!"</p>
+                <h4>- Ali Ghulam Murtaza</h4>
+            </div>
+            <div class="testi-card">
+                <div class="stars">⭐⭐⭐⭐⭐</div>
+                <p>"The interface is so smooth. Ordering food has never been this easy."</p>
+                <h4>- Mirza Zaid Baig</h4>
+            </div>
+        </div>
+    </section>
+
+    <section class="newsletter">
+        <div class="container newsletter-container">
+            <div class="newsletter-content">
+                <h2>Get <span>20% Off</span> Your First Order</h2>
+                <p>Join 5,000+ foodies and get exclusive deals delivered to your inbox.</p>
+            </div>
+
+            <form id="newsletter-form" class="news-form">
+                <div class="input-wrapper">
+                    <input type="email" id="news-email" placeholder="Enter your email address" required>
+                    <button type="submit" class="nav-btn btn-primary">Subscribe</button>
+                </div>
+                <small>We promise not to spam you!</small>
+            </form>
+        </div>
+    </section>
+
+    <footer class="main-footer">
+        <p>&copy; 2025 FoodiesHub. Built by Muzzammil, Nehal, Faisal, Hammad & Zulfiqar.</p>
+    </footer>
+
+    <script src="static/js/index.js"></script>
+</body>
+
+</html>

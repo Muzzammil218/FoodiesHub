@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Story - FoodiesHub</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="static/css/base.css">
+    <link rel="stylesheet" href="static/css/about.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">Foodies<span>Hub</span></a>
+            <ul class="nav-links">
+                <li><a href="index.html" class="nav-btn btn-secondary">Home</a></li>
+                <li><a href="menu.html" class="nav-btn btn-secondary">Menu</a></li>
+                <li><a href="about.html" class="nav-btn btn-secondary active">About</a></li>
+                <li><a href="contact.html" class="nav-btn btn-secondary">Contact</a></li>
+                <li><a href="cart.html" class="nav-btn btn-primary">🛒 Cart <span id="cart-count">0</span></a></li>
+                <li><a href="login.html" class="nav-btn btn-primary" id="nav-auth-btn">Login</a></li>
+                <li><button onclick="toggleDark()" id="theme-toggle" class="btn-theme">🌙</button></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="container">
+        <section class="about-hero">
+            <div class="about-content">
+                <h1>Our <span>Mission</span></h1>
+                <p>Founded in 2024, FoodiesHub was born from a simple idea: that high-quality, chef-prepared meals
+                    should be accessible to everyone at the click of a button. We bridge the gap between gourmet
+                    kitchens and your dining table.</p>
+            </div>
+            <div class="about-stats">
+                <div class="stat-card">
+                    <h3>10k+</h3>
+                    <p>Happy Clients</p>
+                </div>
+                <div class="stat-card">
+                    <h3>50+</h3>
+                    <p>Top Chefs</p>
+                </div>
+                <div class="stat-card">
+                    <h3>20min</h3>
+                    <p>Avg Delivery</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="team-section">
+            <div class="section-title">
+                <h2>Meet The <span>Founders</span></h2>
+                <p>The visionaries behind the flavor.</p>
+            </div>
+
+            <div class="team-grid">
+                <div class="member-card">
+                    <div class="member-img">
+                        <img src="https://img.freepik.com/free-vector/isolated-young-handsome-man-different-poses-white-background-illustration_632498-859.jpg?semt=ais_hybrid&w=740&q=80"
+                            alt="CEO">
+                    </div>
+                    <div class="member-info">
+                        <h3>Muzzammil</h3>
+                        <span>Chief Executive Officer</span>
+                        <p>A former tech lead who believed that algorithms could help predict the perfect spice levels.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="member-card">
+                    <div class="member-img">
+                        <img src="https://img.freepik.com/free-vector/isolated-young-handsome-man-different-poses-white-background-illustration_632498-859.jpg?semt=ais_hybrid&w=740&q=80"
+                            alt="Head Chef">
+                    </div>
+                    <div class="member-info">
+                        <h3>Nehal Ali</h3>
+                        <span>Head of Culinary Arts</span>
+                        <p>With 3 Michelin stars, Sarah ensures that every recipe meets the "FoodiesHub Gold" standard.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="member-card">
+                    <div class="member-info">
+                        <div class="member-img">
+                            <img src="https://img.freepik.com/free-vector/isolated-young-handsome-man-different-poses-white-background-illustration_632498-859.jpg?semt=ais_hybrid&w=740&q=80"
+                                alt="Head Chef">
+                        </div>
+                        <h3>Faisal</h3>
+                        <span>Chief Technology Officer</span>
+                        <p>The architect behind our seamless ordering system. James coded the first version of
+                            FoodiesHub in a garage.</p>
+                    </div>
+                </div>
+
+                <div class="member-card">
+                    <div class="member-info">
+                        <div class="member-img">
+                            <img src="https://img.freepik.com/free-vector/isolated-young-handsome-man-different-poses-white-background-illustration_632498-859.jpg?semt=ais_hybrid&w=740&q=80"
+                                alt="Head Chef">
+                        </div>
+                        <h3>Hammad</h3>
+                        <span>Director of Operations</span>
+                        <p>Expert in logistics, Linda manages our fleet to ensure your food is always delivered piping
+                            hot.</p>
+                    </div>
+                </div>
+
+                <div class="member-card">
+                    <div class="member-img">
+                        <img src="https://img.freepik.com/free-vector/isolated-young-handsome-man  -different-poses-white-background-illustration_632498-859.jpg?semt=ais_hybrid&w=740&q=80"
+                            alt="Head Chef">
+                    </div>
+                    <div class="member-info">
+                        <h3>Zulfiqar</h3>
+                        <span>Creative Director</span>
+                        <p>The eye for detail. Marcus ensures our brand looks as delicious as the food we serve.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="static/js/index.js"></script>
+</body>
+
+</html>

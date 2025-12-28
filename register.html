@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Account - FoodiesHub</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="static/css/base.css">
+    <link rel="stylesheet" href="static/css/register.css">
+</head>
+<body class="auth-page">
+
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">Foodies<span>Hub</span></a>
+
+            <ul class="nav-links">
+                <li><a href="index.html" class="nav-btn btn-secondary">Home</a></li>
+                <li><a href="menu.html" class="nav-btn btn-secondary">Menu</a></li>
+                <li><a href="about.html" class="nav-btn btn-secondary">About</a></li>
+                <li><a href="contact.html" class="nav-btn btn-secondary">Contact</a></li>
+                
+                <li><a href="cart.html" class="nav-btn btn-primary">🛒 Cart</a></li>
+                <li><a href="login.html" class="nav-btn btn-primary">Login</a></li>
+                
+                <li><button onclick="toggleDark()" id="theme-toggle" class="btn-theme">🌙</button></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="auth-container">
+        <div class="auth-card reg-card">
+            <div class="auth-header">
+                <h2>Join <span>FoodiesHub</span></h2>
+                <p>Create an account to start ordering your favorite meals.</p>
+            </div>
+
+            <form id="register-form" class="auth-form">
+                <div class="input-group">
+                    <label for="reg-name">Full Name</label>
+                    <input type="text" id="reg-name" placeholder="John Doe" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="reg-email">Email Address</label>
+                    <input type="email" id="reg-email" placeholder="john@example.com" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="reg-pass">Password</label>
+                    <input type="password" id="reg-pass" placeholder="Min. 8 characters" minlength="8" required>
+                </div>
+
+                <div class="terms-check">
+                    <input type="checkbox" id="terms" required>
+                    <label for="terms">I agree to the <span>Terms & Conditions</span></label>
+                </div>
+
+                <button type="submit" id="reg-submit" class="auth-btn">
+                    Create My Account
+                </button>
+            </form>
+
+            <div class="auth-footer">
+                <p>Already a member? <a href="login.html">Login here</a></p>
+                <a href="index.html" class="back-link">← Back to Homepage</a>
+            </div>
+        </div>
+    </main>
+
+    <script src="static/js/index.js"></script>
+    <script src="static/js/register.js"></script>
+
+</body>
+</html>

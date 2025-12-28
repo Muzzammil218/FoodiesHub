@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu | FoodiesHub</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="static/css/base.css">
+    <link rel="stylesheet" href="static/css/menu.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">Foodies<span>Hub</span></a>
+            <ul class="nav-links">
+                <li><a href="index.html" class="nav-btn btn-secondary">Home</a></li>
+                <li><a href="menu.html" class="nav-btn btn-secondary active">Menu</a></li>
+                <li><a href="about.html" class="nav-btn btn-secondary">About</a></li>
+                <li><a href="contact.html" class="nav-btn btn-secondary">Contact</a></li>
+                <li><a href="cart.html" class="nav-btn btn-primary">🛒 Cart <span id="cart-count">0</span></a></li>
+                <li><a href="login.html" class="nav-btn btn-primary" id="nav-auth-btn">Login</a></li>
+                <li><button onclick="toggleDark()" id="theme-toggle" class="btn-theme">🌙</button></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="container">
+        <header class="menu-header">
+            <h1>Explore Our <span>Delicious Menu</span></h1>
+            <p>Hand-picked ingredients for an unforgettable taste.</p>
+
+            <div class="menu-controls">
+                <div class="filter-bar">
+                    <button class="filter-btn active" data-category="all">All Items</button>
+                    <button class="filter-btn" data-category="pizza">Pizza</button>
+                    <button class="filter-btn" data-category="burgers">Burgers</button>
+                    <button class="filter-btn" data-category="desserts">Desserts</button>
+                </div>
+                <div class="search-wrapper">
+                    <input type="text" id="menu-search" placeholder="Search for food...">
+                </div>
+            </div>
+        </header>
+
+        <section id="menu-grid" class="menu-grid">
+        </section>
+    </main>
+
+    <script src="static/js/index.js"></script>
+    <script src="static/js/menu.js"></script>
+</body>
+
+</html>

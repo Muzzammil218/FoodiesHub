@@ -1,0 +1,172 @@
+/* --- Registration Page Layout --- */
+.auth-page {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.auth-container {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 20px;
+    background: radial-gradient(circle at bottom left, rgba(255, 71, 87, 0.05), transparent);
+}
+
+/* --- The Registration Card --- */
+.reg-card {
+    background: var(--white);
+    padding: 45px;
+    border-radius: 32px;
+    width: 100%;
+    max-width: 460px;
+    /* Slightly wider for better name input display */
+    box-shadow: 0 25px 50px rgba(0, 0, 0, 0.1);
+    border-top: 6px solid var(--primary);
+    /* Visual accent to differentiate from login */
+    text-align: center;
+    animation: regSlideUp 0.8s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+/* --- Header Styling --- */
+.auth-header h2 {
+    font-size: 2.3rem;
+    font-weight: 800;
+    margin-bottom: 10px;
+}
+
+.auth-header h2 span {
+    color: var(--primary);
+}
+
+.auth-header p {
+    color: #777;
+    font-size: 0.95rem;
+    margin-bottom: 30px;
+}
+
+/* --- Form Optimization --- */
+.auth-form {
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.input-group label {
+    display: block;
+    font-weight: 600;
+    font-size: 0.85rem;
+    margin-bottom: 8px;
+    margin-left: 4px;
+    color: var(--text);
+}
+
+.input-group input {
+    width: 100%;
+    padding: 14px 18px;
+    border-radius: 12px;
+    border: 2px solid #f1f2f6;
+    background: #f8f9fa;
+    color: var(--text);
+    font-size: 1rem;
+    transition: var(--transition);
+}
+
+/* Input Focus Glow */
+.input-group input:focus {
+    outline: none;
+    border-color: var(--primary);
+    background: var(--white);
+    box-shadow: 0 0 0 4px rgba(255, 71, 87, 0.1);
+}
+
+/* --- Terms & Conditions Checkbox --- */
+.terms-check {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 5px 0 10px;
+}
+
+.terms-check input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+    accent-color: var(--primary);
+    cursor: pointer;
+}
+
+.terms-check label {
+    font-size: 0.85rem;
+    color: #666;
+    cursor: pointer;
+}
+
+.terms-check label span {
+    color: var(--primary);
+    font-weight: 600;
+}
+
+/* --- Submit Button --- */
+.auth-btn {
+    width: 100%;
+    padding: 16px;
+    background: var(--primary);
+    color: rgb(147, 101, 101);
+    border: none;
+    border-radius: 12px;
+    font-size: 1.1rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: var(--transition);
+}
+
+.auth-btn:hover {
+    background: var(--dark);
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* --- Footer --- */
+.auth-footer {
+    margin-top: 30px;
+    border-top: 1px solid #eee;
+    padding-top: 20px;
+}
+
+.auth-footer a {
+    color: var(--primary);
+    text-decoration: none;
+    font-weight: 700;
+}
+
+.back-link {
+    display: inline-block;
+    margin-top: 15px;
+    font-size: 0.85rem;
+    color: #999 !important;
+    font-weight: 400 !important;
+}
+
+/* --- Animations --- */
+@keyframes regSlideUp {
+    from {
+        opacity: 0;
+        transform: scale(0.95) translateY(40px);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1) translateY(0);
+    }
+}
+
+/* --- Mobile Responsiveness --- */
+@media (max-width: 480px) {
+    .reg-card {
+        padding: 30px 20px;
+        border-radius: 20px;
+        box-shadow: none;
+    }
+}

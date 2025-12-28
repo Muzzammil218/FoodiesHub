@@ -1,0 +1,182 @@
+/* --- Google Fonts --- */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+/* --- Design System --- */
+:root {
+    --primary: #ff4757;
+    --primary-hover: #e84118;
+    --dark: #2f3542;
+    --white: #ffffff;
+    --bg: #f1f2f6;
+    --text: #2f3542;
+    --text-muted: #747d8c;
+    --shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    --shadow-hover: 0 15px 35px rgba(255, 71, 87, 0.2);
+    --transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+
+[data-theme="dark"] {
+    --bg: #1e1e26;
+    --white: #2d2d3a;
+    --text: #f1f2f6;
+    --text-muted: #a4b0be;
+    --dark: #ffffff;
+    --shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+/* --- Global Resets --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+    text-decoration: none !important; /* Forces removal of underlines */
+    color: inherit;
+    list-style: none
+}
+
+body {
+    background-color: var(--bg);
+    color: var(--text);
+    transition: background 0.4s ease, color 0.4s ease;
+    overflow-x: hidden;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* --- Navigation --- */
+.navbar {
+    background: var(--white);
+    min-height: 85px;
+    display: flex;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: var(--shadow);
+}
+
+.nav-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+}
+
+.logo {
+    font-size: 1.6rem;
+    font-weight: 800;
+    color: var(--text);
+    letter-spacing: -1px;
+}
+
+.logo span { color: var(--primary); }
+
+.nav-links {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.nav-btn {
+    padding: 10px 20px;
+    border-radius: 50px;
+    font-weight: 600;
+    font-size: 0.9rem;
+    transition: var(--transition);
+}
+
+.btn-secondary { color: var(--text); }
+.btn-secondary:hover, .btn-secondary.active {
+    color: var(--primary);
+    background: rgba(255, 71, 87, 0.08);
+}
+
+.btn-primary {
+    background: var(--primary);
+    color: white !important;
+}
+
+.btn-primary:hover {
+    background: var(--dark);
+    transform: translateY(-3px);
+    box-shadow: var(--shadow-hover);
+}
+
+.btn-theme {
+    background: var(--bg);
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.2rem;
+    transition: var(--transition);
+    border: 1px solid rgba(0,0,0,0.05);
+}
+
+/* --- Responsive Layout Engine --- */
+
+/* Tablet Adjustments */
+@media (max-width: 1024px) {
+    .container { width: 95%; }
+    .nav-btn { padding: 8px 12px; font-size: 0.85rem; }
+}
+
+/* Mobile Adjustments (The "Stacking" Logic) */
+@media (max-width: 768px) {
+    .navbar { height: auto; padding: 15px 0; }
+    
+    .nav-container {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        width: 100%;
+    }
+
+    /* CRITICAL: Force all grid-based sections to stack */
+    .hero-grid, 
+    .about-grid, 
+    .contact-grid, 
+    .cart-wrapper, 
+    .profile-container,
+    .testimonial-grid {
+        display: flex !important;
+        flex-direction: column !important;
+        text-align: center !important;
+    }
+
+    /* Ensure images don't overflow */
+    .hero-image img, .about-image img, .food-card img {
+        width: 100% !important;
+        max-width: 400px;
+        margin: 0 auto;
+    }
+
+    h1 { font-size: 2.2rem !important; }
+    h2 { font-size: 1.8rem !important; }
+}
+
+/* Small Phones */
+@media (max-width: 480px) {
+    .nav-links {
+        display: grid !important;
+        grid-template-columns: 1fr 1fr; /* Buttons sit in pairs */
+        width: 100%;
+    }
+    
+    .btn-theme { grid-column: span 2; margin: 0 auto; } /* Center theme toggle */
+    
+    .logo { font-size: 1.4rem; }
+}

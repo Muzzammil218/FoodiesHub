@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - FoodiesHub</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="static/css/base.css">
+    <link rel="stylesheet" href="static/css/login.css">
+</head>
+
+<body class="auth-page">
+
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">Foodies<span>Hub</span></a>
+
+            <ul class="nav-links">
+                <li><a href="index.html" class="nav-btn btn-secondary">Home</a></li>
+                <li><a href="menu.html" class="nav-btn btn-secondary">Menu</a></li>
+                <li><a href="about.html" class="nav-btn btn-secondary">About</a></li>
+                <li><a href="contact.html" class="nav-btn btn-secondary">Contact</a></li>
+
+                <li><a href="cart.html" class="nav-btn btn-primary">🛒 Cart</a></li>
+                <li><a href="register.html" class="nav-btn btn-primary">Register</a></li>
+
+                <li><button onclick="toggleDark()" id="theme-toggle" class="btn-theme"
+                        title="Toggle Dark Mode">🌙</button></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="auth-container">
+        <div class="auth-card">
+            <div class="auth-header">
+                <h2>Welcome <span>Back</span></h2>
+                <p>Enter your credentials to access your account.</p>
+            </div>
+
+            <form id="login-form" class="auth-form">
+                <div class="input-group">
+                    <label for="login-email">Email Address</label>
+                    <input type="email" id="login-email" placeholder="name@example.com" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="login-pass">Password</label>
+                    <input type="password" id="login-pass" placeholder="Enter your password" required>
+                </div>
+
+                <button type="submit" id="login-submit" class="auth-btn">
+                    Login to Account
+                </button>
+            </form>
+
+            <div class="auth-footer">
+                <p>Don't have an account? <a href="register.html">Sign Up Now</a></p>
+                <div class="divider">OR</div>
+                <a href="index.html" class="back-link">← Back to Homepage</a>
+            </div>
+        </div>
+    </main>
+
+    <script src="static/js/index.js"></script>
+    <script src="static/js/login.js"></script>
+
+</body>
+
+</html>
